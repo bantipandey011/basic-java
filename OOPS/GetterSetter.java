@@ -13,7 +13,7 @@ class stu{
         rollno=x;
     }
 }
-
+// GitHub push test
 public class GetterSetter {
     public static void main(String[] args) {
         stu s1=new stu();
